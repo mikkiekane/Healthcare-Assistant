@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #00D1FF;
+  --color-background: #0A0A0A;
+  --color-surface: #141414;
+  --color-border: #262626;
+  --color-text-primary: #EDEDED;
+  --color-text-secondary: #A1A1A1;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-text-primary antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.linear-mask {
+  mask-image: linear-gradient(to bottom, transparent, black 10%, black 90%, transparent);
+}
+
+.glass-panel {
+  @apply bg-surface/50 backdrop-blur-md border border-border;
+}
+
+.bg-healthcare {
+  background-image: linear-gradient(rgba(10, 10, 10, 0.85), rgba(10, 10, 10, 0.95)), url('https://picsum.photos/seed/philippines-modern-healthcare/1920/1080');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
